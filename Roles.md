@@ -1,4 +1,4 @@
-[[简体中文](Roles.zh-CN.md)] | [English](Roles.md)
+[[English|Roles]] | [[简体中文|Roles]]
 
 # Roles
 

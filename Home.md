@@ -1,4 +1,4 @@
-[[简体中文](Home.zh-CN.md)] | [English](Home.md)
+[[English|Home]] | [[简体中文|Home]]
 
 # multi-agent-engineering Wiki
 

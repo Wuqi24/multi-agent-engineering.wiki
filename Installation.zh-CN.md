@@ -1,4 +1,4 @@
-[[English](Installation.md)] | [简体中文](Installation.zh-CN.md)
+[[English|Installation]] | [[简体中文|Installation]]
 
 # 安装与版本历史
 

@@ -1,4 +1,4 @@
-[[简体中文](Workflow.zh-CN.md)] | [English](Workflow.md)
+[[English|Workflow]] | [[简体中文|Workflow]]
 
 # Workflow
 
