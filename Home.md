@@ -1,30 +1,32 @@
+[[简体中文](Home.zh-CN.md)] | [English](Home.md)
+
 # multi-agent-engineering Wiki
 
-> 测试版 v0.1.0 · 个人自制 Codex Skill · Gate 化多 Agent 协作研发工作流
+> Beta v0.1.0 · Personal Codex Skill · Gate-based Multi-Agent Engineering Workflow
 
-**定位：把软件的改动从"直接动手"变成"五道可验证的 Gate"——只读审计 → 不变量护栏 → 设计批准 → 分阶段实施 → 独立回归，按任务规模缩放，让 AI 改得安全、改得可审计。**
+**One-liner: turn code changes from "just do it" into five verifiable Gates — Read-Only Audit → Invariant Guardrails → Design Approval → Staged Implementation → Independent Regression — scaled by task size.**
 
-## 这是什么
+## What It Is
 
-- 轻量工程流程护栏：不替项目写代码，只约束"怎么改"
-- AI 可执行的协作流程：六个临时角色 + 交接模板 + Gate 验收
-- 通用：CLI / Web / 数据 / 自动化脚本 / 非代码工程流程
-- 按规模缩放：Spike / Bounded / Architectural
-- 纯 Markdown：零依赖、可审计、可版本化
+- Lightweight workflow guardrails: doesn't write project code, only constrains how changes are made
+- An executable collaboration workflow for AI: six temporary roles + handoff templates + Gate acceptance
+- Generic: CLI / Web / Data / automation scripts / non-code workflows
+- Scaled by size: Spike / Bounded / Architectural
+- Pure Markdown: zero dependencies, auditable, versionable
 
-## 这不是什么
+## What It Is Not
 
-- 不是 Agent 编排框架（不建 Registry / DAG / Orchestrator）
-- 不是任务管理系统（不替代 issue / todo）
-- 不是代码生成器（不替 AI 写功能）
-- 不是安全扫描器（安全审查请用 skillspector-scan）
+- Not an agent orchestration framework (no Registry / DAG / Orchestrator)
+- Not a task manager (doesn't replace issue / todo)
+- Not a code generator (doesn't write features)
+- Not a security scanner (use skillspector-scan for that)
 
-## 导航
+## Navigation
 
-- [[工作流]]（五道 Gate + 规模缩放）
-- [[角色边界]]（六角色）
-- [[安装与版本历史]]
+- [[Workflow]] (Five Gates + Scaling)
+- [[Roles]] (six roles)
+- [[Installation]] (install + version history)
 
-## 责任声明
+## Disclaimer
 
-个人自制测试版，按"现状"提供，不提供任何保证；使用风险自负，安装前请自行安全审查。
+Personal, beta-quality skill provided AS-IS, without warranty; use at your own risk; review before install.

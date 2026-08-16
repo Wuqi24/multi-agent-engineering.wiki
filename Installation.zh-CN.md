@@ -1,3 +1,5 @@
+[[English](Installation.md)] | [简体中文](Installation.zh-CN.md)
+
 # 安装与版本历史
 
 ## 安装

@@ -1,3 +1,5 @@
+[[English](Workflow.md)] | [简体中文](Workflow.zh-CN.md)
+
 # 工作流
 
 ## 五道 Gate

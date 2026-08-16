@@ -1,3 +1,5 @@
+[[English](Roles.md)] | [简体中文](Roles.zh-CN.md)
+
 # 角色边界
 
 六种临时任务角色，不是永久 Agent：
