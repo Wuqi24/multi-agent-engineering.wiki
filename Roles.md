@@ -1,4 +1,4 @@
-[[English|Roles]] | [[简体中文|Roles]]
+[[English|Roles]] | [[简体中文|Roles.zh-CN]]
 
 # Roles
 
