@@ -1,4 +1,4 @@
-[[English|Home]] | [[简体中文|Home.zh-CN]]
+[[English|Home]] | [[简体中文|首页]]
 
 # multi-agent-engineering 中文文档
 
@@ -23,9 +23,9 @@
 
 ## 导航
 
-- [[Workflow|工作流]]（五道 Gate + 规模缩放）
-- [[Roles|角色边界]]（六角色）
-- [[Installation|安装与版本历史]]
+- [[工作流]]（五道 Gate + 规模缩放）
+- [[角色边界]]（六角色）
+- [[安装与版本历史]]
 
 ## 责任声明
 

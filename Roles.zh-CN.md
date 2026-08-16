@@ -1,4 +1,4 @@
-[[English|Roles]] | [[简体中文|Roles.zh-CN]]
+[[English|Roles]] | [[简体中文|角色边界]]
 
 # 角色边界
 

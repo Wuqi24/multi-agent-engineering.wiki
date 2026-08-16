@@ -1,4 +1,4 @@
-[[English|Workflow]] | [[简体中文|Workflow.zh-CN]]
+[[English|Workflow]] | [[简体中文|工作流]]
 
 # Workflow
 
