@@ -1,4 +1,4 @@
-[[English|Installation]] | [[简体中文|安装与版本历史]]
+[[English|Installation.en]] | [[简体中文|安装与版本历史]]
 
 # Installation & Version History
 
