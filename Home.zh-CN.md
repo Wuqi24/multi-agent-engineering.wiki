@@ -1,6 +1,6 @@
 [[English|Home]] | [[简体中文|Home.zh-CN]]
 
-# multi-agent-engineering Wiki
+# multi-agent-engineering 中文文档
 
 > 测试版 v0.1.0 · 个人自制 Codex Skill · Gate 化多 Agent 协作研发工作流
 
